@@ -1,6 +1,6 @@
+.venv/
 .venv311/
-db/
 __pycache__/
 *.pyc
-
 .env
+streamlit.log
