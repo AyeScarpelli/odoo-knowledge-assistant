@@ -191,26 +191,34 @@ streamlit run app.py
 
 # Capturas de pantalla
 
-*Próximamente.*
+· Pantalla principal
+
+![Pantalla principal](assets/Odoo-Knowledge-Assistant.png)
 
 ---
 
-# Video demostrativo
+· Ejemplo de consulta
 
-*Próximamente.*
-
----
-
-# Próximas mejoras
-
-- Persistencia del historial de conversaciones.
-- Soporte para nuevos formatos de documentos.
-- Citas y referencias de las respuestas.
-- Gestión de múltiples bases documentales.
-- Autenticación de usuarios.
-- Despliegue en Oracle Cloud Infrastructure.
+![Consulta](assets/Odoo-Knowledge-Assistant2.png)
 
 ---
+
+· Evidencia del despliegue en Oracle Cloud
+
+![Oracle Cloud](assets/Evidencia%20de%20conexion%20Oracle%20Cloud.png)
+
+---
+· Video demostrativo
+
+Puede verse una demostración completa del funcionamiento del asistente en:
+
+https://drive.google.com/file/d/1sMUT-mhdaw2BBIALBU6tjWghe0NI5p_u/view?usp=sharing
+---
+# Despliegue
+
+La aplicación fue desplegada en una máquina virtual de Oracle Cloud Infrastructure (OCI), utilizando Ubuntu Server como entorno de ejecución.
+
+El asistente procesa la documentación local mediante una base vectorial FAISS y responde consultas utilizando la API de Groq como modelo de lenguaje.
 
 # Autora
 
